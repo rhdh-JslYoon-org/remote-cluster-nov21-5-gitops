@@ -1,0 +1,11 @@
+apiVersion: kustomize.config.k8s.io/v1beta1
+kind: Kustomization
+commonLabels:
+  rhtap/gitops: remote-cluster-nov21-5
+  janus-idp.io/tekton: remote-cluster-nov21-5
+  backstage.io/kubernetes-id: remote-cluster-nov21-5
+  backstage.io/kubernetes-namespace: lucas-123
+  app.kubernetes.io/part-of: remote-cluster-nov21-5
+resources:
+  - application-dev.yaml
+  - application-tekton.yaml
